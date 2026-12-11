@@ -1,0 +1,311 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+    <!-- EN: Custom Genes Exporter -->
+    <CGET_MainMenuButton>사용자 지정 유전자 내보내기</CGET_MainMenuButton>
+
+    <!-- EN: Export mod info -->
+    <CGET_ExportModInfo>내보낼 모드 정보</CGET_ExportModInfo>
+    <!-- EN: [Required] Mod name: -->
+    <CGET_ModNameLabel>[필수] 모드 이름:</CGET_ModNameLabel>
+    <!-- EN: [Required] Author: -->
+    <CGET_ModAuthorLabel>[필수] 제작자:</CGET_ModAuthorLabel>
+    <!-- EN: [Required] PackageId: -->
+    <CGET_ModPackageIdLabel>[필수] PackageId:</CGET_ModPackageIdLabel>
+    <!-- EN: [Required] DefName: -->
+    <CGET_GeneDefNameLabel>[필수] DefName:</CGET_GeneDefNameLabel>
+    <!-- EN: [Optional] Gene description: -->
+    <CGET_GeneDescriptionLabel>[선택] 유전자 설명:</CGET_GeneDescriptionLabel>
+
+    <!-- EN: Select gene type: -->
+    <CGET_GeneTypeLabel>유전자 유형 선택:</CGET_GeneTypeLabel>
+    <!-- EN: Functional gene -->
+    <CGET_GeneTypeFunctional>기능 유전자</CGET_GeneTypeFunctional>
+    <!-- EN: Skin color gene -->
+    <CGET_GeneTypeSkin>피부색 유전자</CGET_GeneTypeSkin>
+    <!-- EN: Hair color gene -->
+    <CGET_GeneTypeHair>머리색 유전자</CGET_GeneTypeHair>
+    <!-- EN: Function -->
+    <CGET_GeneTypeShortFunctional>기능</CGET_GeneTypeShortFunctional>
+    <!-- EN: Skin -->
+    <CGET_GeneTypeShortSkin>피부색</CGET_GeneTypeShortSkin>
+    <!-- EN: Hair -->
+    <CGET_GeneTypeShortHair>머리색</CGET_GeneTypeShortHair>
+
+    <!-- EN: Metabolism: {0} -->
+    <CGET_MetabolismLine>대사 효율: {0}</CGET_MetabolismLine>
+    <!-- EN: Complexity: {0} -->
+    <CGET_ComplexityLine>복잡도: {0}</CGET_ComplexityLine>
+
+    <!-- EN: Gene category (display category): -->
+    <CGET_CategoryLabel>유전자를 표시할 분류:</CGET_CategoryLabel>
+    <!-- EN: Custom genes -->
+    <CGET_DefaultCategory>사용자 지정 유전자</CGET_DefaultCategory>
+    <!-- EN: {0} (default) -->
+    <CGET_CategoryDefault>{0} (기본값)</CGET_CategoryDefault>
+    <!-- EN: Cosmetic_Skin (default) -->
+    <CGET_SkinCategoryDefault>외형 - 피부 (기본값)</CGET_SkinCategoryDefault>
+    <!-- EN: Cosmetic_Hair (default) -->
+    <CGET_HairCategoryDefault>외형 - 머리카락 (기본값)</CGET_HairCategoryDefault>
+    <!-- EN: Cosmetic_Skin -->
+    <CGET_CategorySkin>외형 - 피부</CGET_CategorySkin>
+    <!-- EN: Cosmetic_Hair -->
+    <CGET_CategoryHair>외형 - 머리카락</CGET_CategoryHair>
+
+    <!-- EN: [Optional] Experimental: -->
+    <CGET_ExperimentalLabel>[선택] 실험적 기능:</CGET_ExperimentalLabel>
+    <!-- EN: Select gene class -->
+    <CGET_SelectGeneClass>유전자 클래스 선택</CGET_SelectGeneClass>
+    <!-- EN: {0} (from: {1}) -->
+    <CGET_GeneClassFrom>{0} (제공 모드: {1})</CGET_GeneClassFrom>
+    <!-- EN: Default -->
+    <CGET_Default>기본값</CGET_Default>
+    <!-- EN: Note: Other options are disabled because a custom gene class is used. -->
+    <CGET_CustomClassWarning1>사용자 지정 유전자 클래스를 사용하면 다른 옵션은 비활성화됩니다.</CGET_CustomClassWarning1>
+    <!-- EN: Custom classes usually include their own logic. -->
+    <CGET_CustomClassWarning2>사용자 지정 클래스는 대개 유전자의 동작을 자체적으로 정의합니다.</CGET_CustomClassWarning2>
+    <!-- EN: [Optional] Experimental debug -->
+    <CGET_ExperimentalDebugLabel>[선택] 실험적 디버그 모드</CGET_ExperimentalDebugLabel>
+    <!-- EN: When enabled, the stat, need and trait dropdowns show all options in the game, including modded ones. -->
+    <CGET_ExperimentalDebugTip>켜면 능력치, 욕구, 특성 선택 목록에 다른 모드에서 추가한 항목까지 모두 표시됩니다.</CGET_ExperimentalDebugTip>
+
+    <!-- EN: Disable needs: -->
+    <CGET_DisableNeedsLabel>비활성화할 욕구:</CGET_DisableNeedsLabel>
+    <!-- EN: Forced traits: -->
+    <CGET_ForcedTraitsLabel>부여할 특성:</CGET_ForcedTraitsLabel>
+    <!-- EN: Suppressed traits: -->
+    <CGET_SuppressedTraitsLabel>억제할 특성:</CGET_SuppressedTraitsLabel>
+    <!-- EN: Add -->
+    <CGET_Add>추가</CGET_Add>
+    <!-- EN: Delete -->
+    <CGET_Delete>삭제</CGET_Delete>
+    <!-- EN: Stat factors: -->
+    <CGET_StatFactorsLabel>능력치 배율:</CGET_StatFactorsLabel>
+    <!-- EN: Stat offsets: -->
+    <CGET_StatOffsetsLabel>능력치 증감량:</CGET_StatOffsetsLabel>
+
+    <!-- EN: Other Modifiers: -->
+    <CGET_ExtendedFieldsLabel>기타 효과:</CGET_ExtendedFieldsLabel>
+    <!-- EN: Abilities: -->
+    <CGET_AbilitiesLabel>부여할 능력:</CGET_AbilitiesLabel>
+    <!-- EN: Immune to (hediff): -->
+    <CGET_MakeImmuneToLabel>면역을 부여할 건강 상태:</CGET_MakeImmuneToLabel>
+    <!-- EN: Block hediff givers: -->
+    <CGET_HediffGiversCannotGiveLabel>발생을 차단할 건강 상태:</CGET_HediffGiversCannotGiveLabel>
+    <!-- EN: Enable needs: -->
+    <CGET_EnablesNeedsLabel>활성화할 욕구:</CGET_EnablesNeedsLabel>
+    <!-- EN: Capacity mods: -->
+    <CGET_CapModsLabel>신체 기능 조정:</CGET_CapModsLabel>
+    <!-- EN: Damage factors: -->
+    <CGET_DamageFactorsLabel>받는 피해 배율:</CGET_DamageFactorsLabel>
+    <!-- EN: Aptitudes: -->
+    <CGET_AptitudesLabel>기술 적성:</CGET_AptitudesLabel>
+    <!-- EN: Passion mod: -->
+    <CGET_PassionModLabel>기술 열정 조정:</CGET_PassionModLabel>
+    <!-- EN: Passion mod -->
+    <CGET_PassionModTypeLabel>열정 조정 방식</CGET_PassionModTypeLabel>
+    <!-- EN: Skill -->
+    <CGET_SkillLabel>기술</CGET_SkillLabel>
+    <!-- EN: Add one level -->
+    <CGET_PassionAddOne>열정 한 단계 높이기</CGET_PassionAddOne>
+    <!-- EN: Drop all -->
+    <CGET_PassionDropAll>열정 모두 제거</CGET_PassionDropAll>
+    <!-- EN: None -->
+    <CGET_None>없음</CGET_None>
+    <!-- EN: Mental break: -->
+    <CGET_MentalBreakLabel>정신이상 유형:</CGET_MentalBreakLabel>
+    <!-- EN: Mental break MTB (days): -->
+    <CGET_MentalBreakMtbLabel>정신이상 평균 발생 간격(일):</CGET_MentalBreakMtbLabel>
+    <!-- EN: Pain offset: -->
+    <CGET_PainOffsetLabel>통증 증감량:</CGET_PainOffsetLabel>
+    <!-- EN: Pain factor: -->
+    <CGET_PainFactorLabel>통증 배율:</CGET_PainFactorLabel>
+    <!-- EN: Food poisoning chance: -->
+    <CGET_FoodPoisoningLabel>식중독 확률 배율:</CGET_FoodPoisoningLabel>
+    <!-- EN: Social fight chance: -->
+    <CGET_SocialFightLabel>사교적 다툼 확률 배율:</CGET_SocialFightLabel>
+    <!-- EN: Aggro break selection: -->
+    <CGET_AggroMentalBreakLabel>정신이상이 폭력적일 확률 배율:</CGET_AggroMentalBreakLabel>
+    <!-- EN: Lovin MTB: -->
+    <CGET_LovinMtbLabel>사랑을 나누는 평균 간격 배율:</CGET_LovinMtbLabel>
+    <!-- EN: Missing gene romance: -->
+    <CGET_MissingGeneRomanceLabel>이 유전자가 없는 상대와의 연애 확률 배율:</CGET_MissingGeneRomanceLabel>
+    <!-- EN: Prison break MTB: -->
+    <CGET_PrisonBreakMtbLabel>탈옥 시도 평균 간격 배율:</CGET_PrisonBreakMtbLabel>
+    <!-- EN: Ignore darkness -->
+    <CGET_IgnoreDarknessLabel>어둠의 불이익 무시</CGET_IgnoreDarknessLabel>
+    <!-- EN: Sterilize -->
+    <CGET_SterilizeLabel>생식 능력 제거</CGET_SterilizeLabel>
+    <!-- EN: Immune to tox gas -->
+    <CGET_ImmuneToToxGasLabel>독가스 면역</CGET_ImmuneToToxGasLabel>
+    <!-- EN: Immune to vacuum burns -->
+    <CGET_ImmuneToVacuumBurnsLabel>진공 화상 면역</CGET_ImmuneToVacuumBurnsLabel>
+    <!-- EN: Prevent permanent wounds -->
+    <CGET_PreventPermanentWoundsLabel>영구적인 상처 예방</CGET_PreventPermanentWoundsLabel>
+    <!-- EN: Don't mind raw food -->
+    <CGET_DontMindRawFoodLabel>날음식을 먹어도 개의치 않음</CGET_DontMindRawFoodLabel>
+
+    <!-- EN: [Optional] Custom icon path: -->
+    <CGET_IconPathLabel>[선택] 사용자 지정 아이콘 경로:</CGET_IconPathLabel>
+    <!-- EN: Icon format {0} is not supported by the game (use .png/.jpg). The default icon is used instead. -->
+    <CGET_IconFormatWarning>게임에서 {0} 형식을 지원하지 않아 기본 아이콘을 사용합니다. .png 또는 .jpg 파일을 선택하세요.</CGET_IconFormatWarning>
+    <!-- EN: [Optional] Custom preview image path: -->
+    <CGET_PreviewImagePathLabel>[선택] 사용자 지정 미리보기 이미지 경로:</CGET_PreviewImagePathLabel>
+    <!-- EN: Add to mod list ({0}) -->
+    <CGET_AddToModList>모드 목록에 추가 (현재 {0}개)</CGET_AddToModList>
+    <!-- EN: Export -->
+    <CGET_ExportButton>내보내기</CGET_ExportButton>
+
+    <!-- EN: PackageId cannot be empty. -->
+    <CGET_PackageIdRequired>PackageId를 입력하세요.</CGET_PackageIdRequired>
+    <!-- EN: PackageId "{0}" is not valid. Use lowercase letters, digits, underscores and at least one dot (for example author.modname). -->
+    <CGET_PackageIdInvalid>"{0}"은 올바른 PackageId가 아닙니다. 영문 소문자, 숫자, 밑줄, 마침표만 쓸 수 있으며 마침표가 하나 이상 필요합니다. 예: author.modname</CGET_PackageIdInvalid>
+    <!-- EN: Gene name cannot be empty. -->
+    <CGET_GeneNameRequired>유전자 이름을 입력하세요.</CGET_GeneNameRequired>
+    <!-- EN: The gene name(s) [{0}] contain no usable characters after removing spaces and punctuation, so the defName would be empty. -->
+    <CGET_GeneNameInvalid>다음 유전자 이름에서 공백과 문장 부호를 제외하면 DefName에 쓸 문자가 남지 않습니다: [{0}]</CGET_GeneNameInvalid>
+    <!-- EN: Updated: {0} -->
+    <CGET_GeneUpdated>수정한 유전자: {0}</CGET_GeneUpdated>
+    <!-- EN: Added gene: {0} ({1} total) -->
+    <CGET_GeneAdded>추가한 유전자: {0} (총 {1}개)</CGET_GeneAdded>
+    <!-- EN: Added gene: {0} ({1} total). The editing area has been cleared for the next gene. -->
+    <CGET_GeneAddedReset>추가한 유전자: {0} (총 {1}개). 다음 유전자를 입력할 수 있도록 편집란을 비웠습니다.</CGET_GeneAddedReset>
+    <!-- EN: The gene "{0}" in the editing area has not been added to the list, so it will not be included in the export.\n\nExport only the {1} genes in the list? -->
+    <CGET_UnsavedGeneConfirm>편집 중인 유전자 "{0}"을 목록에 추가하지 않아 내보내기에서 제외됩니다.\n\n목록에 있는 유전자 {1}개만 내보낼까요?</CGET_UnsavedGeneConfirm>
+    <!-- EN: Notice -->
+    <CGET_Notice>알림</CGET_Notice>
+    <!-- EN: The following gene defNames already exist:\n\n{0}\n\nContinuing will overwrite the corresponding XML files. Overwrite? -->
+    <CGET_DefNameConflict>다음 유전자의 DefName이 이미 있습니다.\n\n{0}\n\n계속하면 해당 XML 파일을 덮어씁니다. 덮어쓸까요?</CGET_DefNameConflict>
+    <!-- EN: Duplicate DefName -->
+    <CGET_DefNameConflictTitle>DefName 중복</CGET_DefNameConflictTitle>
+    <!-- EN: Warning: these genes already exist in another exported mod folder. If both mods are enabled, the game will report duplicate defNames:\n\n{0} -->
+    <CGET_DuplicateInOtherFolder>다음 유전자가 이미 다른 내보내기 모드 폴더에 있습니다. 두 모드를 함께 켜면 DefName 중복 오류가 발생합니다.\n\n{0}</CGET_DuplicateInOtherFolder>
+
+    <!-- EN: (Using the default preview image) -->
+    <CGET_DefaultPreviewInUse>(기본 미리보기 이미지 사용 중)</CGET_DefaultPreviewInUse>
+    <!-- EN: (Default icon) -->
+    <CGET_DefaultIcon>(기본 아이콘)</CGET_DefaultIcon>
+    <!-- EN: (Vanilla hair color icon) -->
+    <CGET_VanillaHairIcon>(기본 게임 머리색 아이콘)</CGET_VanillaHairIcon>
+    <!-- EN: (Vanilla skin color icon) -->
+    <CGET_VanillaSkinIcon>(기본 게임 피부색 아이콘)</CGET_VanillaSkinIcon>
+
+    <!-- EN: <b>Exported mod info</b> -->
+    <CGET_ExportedModInfoHeader>&lt;b&gt;내보낼 모드 정보&lt;/b&gt;</CGET_ExportedModInfoHeader>
+    <!-- EN: <b>Gene info preview</b> -->
+    <CGET_GeneInfoPreviewHeader>&lt;b&gt;유전자 정보 미리보기&lt;/b&gt;</CGET_GeneInfoPreviewHeader>
+    <!-- EN: Name: {0} -->
+    <CGET_LineName>이름: {0}</CGET_LineName>
+    <!-- EN: Author: {0} -->
+    <CGET_LineAuthor>제작자: {0}</CGET_LineAuthor>
+    <!-- EN: PackageId: {0} -->
+    <CGET_LinePackageId>PackageId: {0}</CGET_LinePackageId>
+    <!-- EN: Description: {0} -->
+    <CGET_LineDescription>설명: {0}</CGET_LineDescription>
+    <!-- EN: Category: {0} -->
+    <CGET_LineCategory>분류: {0}</CGET_LineCategory>
+    <!-- EN: Gene type: {0} -->
+    <CGET_LineGeneType>유전자 유형: {0}</CGET_LineGeneType>
+    <!-- EN: Unnamed -->
+    <CGET_Unnamed>이름 없음</CGET_Unnamed>
+    <!-- EN: No description -->
+    <CGET_NoDescription>설명 없음</CGET_NoDescription>
+    <!-- EN: Gene class: {0} -->
+    <CGET_LineGeneClass>유전자 클래스: {0}</CGET_LineGeneClass>
+    <!-- EN: Source mod: {0} -->
+    <CGET_LineSourceMod>제공 모드: {0}</CGET_LineSourceMod>
+    <!-- EN: Custom effect descriptions: -->
+    <CGET_CustomEffectsHeader>사용자 지정 효과 설명:</CGET_CustomEffectsHeader>
+    <!-- EN: Skin color -->
+    <CGET_SkinColor>피부색</CGET_SkinColor>
+    <!-- EN: Hair color -->
+    <CGET_HairColor>머리색</CGET_HairColor>
+    <!-- EN: {0}:  -->
+    <CGET_ColorPreviewPrefix>{0}: </CGET_ColorPreviewPrefix>
+    <!-- EN: RGB({1}, {2}, {3})  #{0} -->
+    <CGET_ColorPreviewSuffix>RGB({1}, {2}, {3})  #{0}</CGET_ColorPreviewSuffix>
+    <!-- EN: Output: {0} -->
+    <CGET_OutputResult>출력 결과: {0}</CGET_OutputResult>
+
+    <!-- EN: <b>Effects</b> -->
+    <CGET_EffectsHeader>&lt;b&gt;효과&lt;/b&gt;</CGET_EffectsHeader>
+    <!-- EN: • Removes the {0} need -->
+    <CGET_RemovesNeed>• 사라지는 욕구: {0}</CGET_RemovesNeed>
+    <!-- EN: • Forces trait: {0} -->
+    <CGET_ForcedTraitLine>• 부여되는 특성: {0}</CGET_ForcedTraitLine>
+    <!-- EN: • Suppresses trait: {0} -->
+    <CGET_SuppressedTraitLine>• 억제되는 특성: {0}</CGET_SuppressedTraitLine>
+    <!-- EN: • No notable effects -->
+    <CGET_NoEffects>• 특별한 효과 없음</CGET_NoEffects>
+    <!-- EN: • Carriers of this gene have skin color #{0} -->
+    <CGET_ColorCarrierLine>• 이 유전자를 지닌 사람의 피부색: #{0}</CGET_ColorCarrierLine>
+    <!-- EN: {0} ({1}%) -->
+    <CGET_OffsetWithPercent>{0} ({1}%)</CGET_OffsetWithPercent>
+
+    <!-- EN: <b>Added genes</b>: {0} (already exported in the mod: {1}) -->
+    <CGET_PendingGenesHeader>&lt;b&gt;추가한 유전자&lt;/b&gt;: {0}개 (이미 모드로 내보낸 유전자: {1}개)</CGET_PendingGenesHeader>
+    <!-- EN: Manage -->
+    <CGET_ManageExported>관리</CGET_ManageExported>
+    <!-- EN: View and delete the gene XML files that were already exported into this mod folder. -->
+    <CGET_ManageExportedTip>이 모드 폴더에 이미 내보낸 유전자 XML 파일을 확인하거나 삭제합니다.</CGET_ManageExportedTip>
+    <!-- EN: No genes have been exported to {0} yet. -->
+    <CGET_NoExportedGenes>{0}에 내보낸 유전자가 아직 없습니다.</CGET_NoExportedGenes>
+    <!-- EN: Delete exported gene -->
+    <CGET_DeleteExportedTitle>내보낸 유전자 삭제</CGET_DeleteExportedTitle>
+    <!-- EN: "{0}" has already been exported into the mod folder.\n\nDelete the XML file from disk as well? -->
+    <CGET_DeleteExportedConfirm>"{0}"은 이미 모드 폴더에 내보낸 유전자입니다.\n\n디스크에 저장된 XML 파일도 삭제할까요?</CGET_DeleteExportedConfirm>
+    <!-- EN: Deleted: {0} -->
+    <CGET_DeleteExportedDone>삭제 완료: {0}</CGET_DeleteExportedDone>
+    <!-- EN: Delete failed: {0} -->
+    <CGET_DeleteExportedFailed>삭제 실패: {0}</CGET_DeleteExportedFailed>
+    <!-- EN: File not found: {0} -->
+    <CGET_DeleteFileNotFound>파일을 찾을 수 없습니다: {0}</CGET_DeleteFileNotFound>
+    <!-- EN: <i>Type</i> -->
+    <CGET_TypeColumn>&lt;i&gt;유형&lt;/i&gt;</CGET_TypeColumn>
+    <!-- EN: (No genes added yet) -->
+    <CGET_NoGenesAdded>(아직 추가한 유전자가 없습니다)</CGET_NoGenesAdded>
+    <!-- EN: Loaded into the editing area: {0} -->
+    <CGET_LoadedToEditor>편집기로 불러온 유전자: {0}</CGET_LoadedToEditor>
+    <!-- EN: Click to load into the editing area -->
+    <CGET_ClickToLoadTip>클릭하면 편집기로 불러옵니다.</CGET_ClickToLoadTip>
+    <!-- EN: <b>Skin color palette</b>: syncs to the RGB fields -->
+    <CGET_SkinPaletteHeader>&lt;b&gt;피부색 팔레트&lt;/b&gt; (선택한 색을 RGB 입력란에 반영)</CGET_SkinPaletteHeader>
+    <!-- EN: <b>Hair color palette</b>: syncs to the RGB fields -->
+    <CGET_HairPaletteHeader>&lt;b&gt;머리색 팔레트&lt;/b&gt; (선택한 색을 RGB 입력란에 반영)</CGET_HairPaletteHeader>
+
+    <!-- EN: {0} override ({1}) -->
+    <CGET_ColorOverride>{0} 재정의 ({1})</CGET_ColorOverride>
+    <!-- EN: Enter RGB values (0-255): -->
+    <CGET_EnterRgb>RGB 값 입력 (0-255):</CGET_EnterRgb>
+    <!-- EN: Generated: <{0}>{1}</{0}> -->
+    <CGET_GeneratedXml>생성된 XML: &lt;{0}&gt;{1}&lt;/{0}&gt;</CGET_GeneratedXml>
+
+    <!-- EN: No genes to export (names cannot be empty). -->
+    <CGET_NoGenesToExport>내보낼 유전자가 없습니다. 유전자 이름을 입력하세요.</CGET_NoGenesToExport>
+    <!-- EN: Exported {0} gene(s) to RimWorld\Mods\{1},Please enable it in the Mod list and restart the game -->
+    <CGET_ExportSuccess>유전자 {0}개를 RimWorld\Mods\{1} 폴더에 내보냈습니다. 모드 목록에서 해당 모드를 켜고 게임을 재시작하세요.</CGET_ExportSuccess>
+    <!-- EN: Exported {0} gene(s) to RimWorld\Mods\{1} (skipped {2} files with the same name). Please enable it in the Mod list and restart the game -->
+    <CGET_ExportSuccessSkipped>유전자 {0}개를 RimWorld\Mods\{1} 폴더에 내보냈습니다. 이름이 같은 파일 {2}개는 건너뛰었습니다. 모드 목록에서 해당 모드를 켜고 게임을 재시작하세요.</CGET_ExportSuccessSkipped>
+    <!-- EN: Export failed: {0} -->
+    <CGET_ExportFailed>내보내기 실패: {0}</CGET_ExportFailed>
+    <!-- EN: No write permission for {0}. RimWorld is installed in Program Files - run the game as administrator, or move the game/mods folder to a writable drive. -->
+    <CGET_ExportNoPermission>{0}에 쓸 권한이 없습니다. RimWorld가 Program Files에 설치된 경우, 게임을 관리자 권한으로 실행하거나 게임 또는 모드 폴더를 쓰기 가능한 드라이브로 옮기세요.</CGET_ExportNoPermission>
+
+    <!-- EN: Custom Genes -->
+    <CGET_DefaultModName>사용자 지정 유전자</CGET_DefaultModName>
+    <!-- EN: Player -->
+    <CGET_DefaultModAuthor>플레이어</CGET_DefaultModAuthor>
+    <!-- EN: Exported custom genes storage. -->
+    <CGET_DefaultModDescription>내보낸 사용자 지정 유전자를 모아 둔 모드입니다.</CGET_DefaultModDescription>
+
+    <!-- EN: Background style -->
+    <CGET_BackgroundStyleLabel>배경 모양</CGET_BackgroundStyleLabel>
+    <!-- EN: Changes the icon background appearance only. Does not affect exported genes. -->
+    <CGET_BackgroundStyleTip>아이콘의 배경 모양을 바꿉니다. 내보내는 유전자에는 영향을 주지 않습니다.</CGET_BackgroundStyleTip>
+
+    <!-- EN: Default -->
+    <CGET_BackgroundDefault>기본</CGET_BackgroundDefault>
+    <!-- EN: Archite -->
+    <CGET_BackgroundArchite>초월입자</CGET_BackgroundArchite>
+    <!-- EN: Endogene -->
+    <CGET_BackgroundEndogene>생식유전자</CGET_BackgroundEndogene>
+</LanguageData>
